@@ -26,5 +26,15 @@
   },
   "dependencies": {
     "express": "^5.2.1"
-  }
+  },
+   "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug index.js",
+      "program": "${workspaceFolder}/index.js",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
 }
